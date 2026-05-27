@@ -62,3 +62,19 @@ agregar en main.ts
         enableImplicitConversion: true
       }
     para convertir paramteros
+
+variables de entorno
+    crear .env y agregar al gitignore
+agregar
+    yarn add @nestjs/config
+    agregar en app.module.ts
+        ConfigModule.forRoot(),
+        
+
+crear config/app.config.ts
+
+joi
+https://www.npmjs.com/package/joi
+    yarn add joi
+
+crear en config/joi.validation.ts
