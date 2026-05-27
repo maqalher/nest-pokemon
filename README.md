@@ -13,9 +13,13 @@ yarn install
 ```
 npm i -g @nestjs/cli
 ```
-4. Lebantar la base de datos
+4. Levantar la base de datos
 ```
 docker-compose up -d
+```
+5. Reconstuir la base de datos con la semilla
+```
+http://localhost:3000/api/v2/seed
 ```
 
 

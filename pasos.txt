@@ -42,3 +42,23 @@ configurar en main.ts
 
 nest g mo common
 nest g pi common/pipes/parseMongoId --no-spec
+
+nest g res seed --no-spec
+    REST API
+    y
+
+axios 
+    yarn add axios@0.27.2
+
+opcional crera en common
+    apadters/axios.adapter.ts
+    interfaces/http-adapter.interface.ts
+
+crear common/dto/pagination.dto.ts
+
+agregar en main.ts
+    transform: true,
+      transformOptions: {
+        enableImplicitConversion: true
+      }
+    para convertir paramteros
