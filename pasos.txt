@@ -1,0 +1,44 @@
+nest new pokedex
+
+Desactivar prettier
+    yarn remove prettier
+    yarn remove eslint-config-prettier eslint-plugin-prettier
+
+Ejecutar
+    yarn start:dev
+
+
+Servir contenido estaico
+    crear public
+    yarn add @nestjs/serve-static
+
+nest g res pokemon --no-spec
+    REST API
+    y
+
+Global Prefix en main.ts
+    app.setGlobalPrefix('api')
+
+Docker
+crear docker-compose.yaml
+    para ejecutar: docker-compose up -d
+
+Agregar conexion a mongoose
+https://docs.nestjs.com/techniques/mongodb
+ yarn add @nestjs/mongoose mongoose
+    agregar en app.module
+        MongooseModule.forRoot('mongodb://localhost:27017/nest-pokemon'),
+
+
+agregar vlaidaciones 
+yarn add class-validator class-transformer
+configurar en main.ts
+    app.useGlobalPipes(
+        new ValidationPipe({
+            whitelist: true,
+            forbidNonWhitelisted: true,
+        })
+    );
+
+nest g mo common
+nest g pi common/pipes/parseMongoId --no-spec
